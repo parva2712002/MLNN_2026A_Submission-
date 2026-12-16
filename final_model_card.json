@@ -1,0 +1,41 @@
+{
+  "thresholds": {
+    "Logistic regression": {
+      "default": 0.5,
+      "F1-optimal": 0.34,
+      "sensitivity>=80%": 0.29
+    },
+    "Random Forest": {
+      "default": 0.5,
+      "F1-optimal": 0.37,
+      "sensitivity>=80%": 0.34
+    },
+    "XGBoost": {
+      "default": 0.5,
+      "F1-optimal": 0.33,
+      "sensitivity>=80%": 0.3
+    }
+  },
+  "selected_params": {
+    "Logistic regression": {
+      "C": 0.1
+    },
+    "Random Forest": {
+      "min_samples_leaf": 3,
+      "max_samples": null,
+      "max_features": 2,
+      "max_depth": 4
+    },
+    "XGBoost": {
+      "colsample_bytree": 0.9879260397312672,
+      "gamma": 1.0326006966023906,
+      "learning_rate": 0.023978735924991917,
+      "max_depth": 1,
+      "min_child_weight": 6,
+      "n_estimators": 334,
+      "reg_lambda": 2.5248091462430837,
+      "subsample": 0.6313825525369063
+    }
+  },
+  "signature": "09aefed13b"
+}
